@@ -52,3 +52,4 @@ Regex anchors `^` and `$` ensure the entire input matches the pattern from start
 | 8 | `withMarks` mutated `r.obtained` to `9` as well | `const copy = record` copied the reference instead of cloning | Used spread syntax: `return { ...record, obtained: marks };` |
 | 9 | `parseOrEmpty("not json")` crashed with `SyntaxError` | `JSON.parse()` throws an uncaught error on invalid JSON | Wrapped `JSON.parse(text)` in `try...catch` and returned `[]` |
 | 10 | `isCourseCode("CIT3315")` returned `true` instead of `false` | Regex lacked `^` and `$` anchors, matching partial strings | Added anchors: `/^[A-Z]{3}\d{3}$/` |
+https://fatimapervaiz622-pixel.github.io/cit331-lab5-marks-tracker/

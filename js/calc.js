@@ -1,6 +1,7 @@
 // calc.js: pure functions. No DOM and no storage in this file.
 function percent(obtained, total) {
   return (obtained / total) * 100;
+  
 }
  
 function letterGrade(pct) {

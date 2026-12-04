@@ -11,7 +11,7 @@
 | C5 | false | false |
 | Order of D1 to D5 | D1, D2, D3, D5, D4 | D1, D2, D3, D5, D4 |
 
----
+
 
 ## Task 1 Observations: Functions & Closures
 - **Declarations vs. Expressions vs. Arrow Functions:** Function declarations (`function percent()`) are hoisted and can be called before they appear in the file, whereas function expressions and arrow functions (`const isPass = ...`) are not hoisted.
